@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>DENIZTHERMOPRO | Профессиональные массажные перчатки</title>
+<meta name="description" content="Термомеханические перчатки с ИК-излучением 42°C. Защита рук специалистов, увеличение прибыли клиник.">
+<meta name="keywords" content="массажные перчатки, защита рук, ИК-излучение, окупаемость клиники">
+
+<style>
+:root{
+  --green:#00c853;
+  --yellow:#ffd600;
+  --dark:#111;
+  --gray:#f5f5f5;
+}
+
+*{box-sizing:border-box;}
+
+body{
+  margin:0;
+  font-family:Arial, Helvetica, sans-serif;
+  color:var(--dark);
+  line-height:1.6;
+}
+
+section{
+  padding:70px 20px;
+}
+
+.container{
+  max-width:1100px;
+  margin:auto;
+}
+
+h1{
+  font-size:40px;
+  margin-bottom:10px;
+}
+
+h2{
+  text-align:center;
+  margin-bottom:25px;
+}
+
+p{
+  text-align:center;
+}
+
+.btn{
+  display:inline-block;
+  padding:16px 28px;
+  margin:10px;
+  background:var(--green);
+  color:#fff;
+  text-decoration:none;
+  font-weight:bold;
+  border-radius:8px;
+  font-size:16px;
+}
+
+.btn-yellow{
+  background:var(--yellow);
+  color:#000;
+}
+
+.hero{
+  text-align:center;
+  padding:120px 20px;
+  background:linear-gradient(135deg,#e8f5e9,#ffffff);
+}
+
+.problem{
+  background:var(--gray);
+}
+
+.problem ul{
+  list-style:none;
+  padding:0;
+  max-width:600px;
+  margin:20px auto 0;
+  font-size:18px;
+}
+
+.problem li{
+  margin:10px 0;
+  text-align:center;
+}
+
+.icons{
+  text-align:center;
+  font-size:18px;
+}
+
+.table{
+  width:100%;
+  border-collapse:collapse;
+  margin-top:20px;
+}
+
+.table th{
+  background:var(--green);
+  color:#fff;
+  padding:12px;
+}
+
+.table td{
+  border:1px solid #ddd;
+  padding:12px;
+  text-align:center;
+}
+
+/* FORM */
+form{
+  max-width:500px;
+  margin:20px auto;
+  display:flex;
+  flex-direction:column;
+}
+
+input, textarea{
+  padding:12px;
+  margin:8px 0;
+  font-size:16px;
+}
+
+.footer{
+  background:#000;
+  color:#fff;
+  text-align:center;
+  padding:40px 20px;
+  font-size:14px;
+}
+
+/* MOBILE */
+@media(max-width:600px){
+  h1{font-size:28px;}
+  .btn{width:90%;}
+}
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container">
+    <h1>DENIZTHERMOPRO</h1>
+    <p>Термомеханические массажные перчатки с ИК-излучением 42°C</p>
+    <p>Сохраняем здоровье рук специалистов и прибыль клиник по всему миру</p>
+    <a href="#order" class="btn">Заказать</a>
+    <a href="#tech" class="btn">Подробнее о технологии</a>
+  </div>
+</section>
+
+<!-- PROBLEM -->
+<section class="problem">
+  <div class="container">
+    <h2>Невидимая эпидемия: профессиональные травмы</h2>
+    <ul>
+      <li>850,000+ клиник по миру</li>
+      <li>5,000,000+ специалистов</li>
+      <li>Средний пик карьеры: 3–5 лет</li>
+      <li>Хроническая боль в руках и спине</li>
+    </ul>
+  </div>
+</section>
+
+<!-- SOLUTION -->
+<section>
+  <div class="container">
+    <h2>Наше решение: усилить руки, а не заменить человека</h2>
+    <p class="icons">🛡️ Защита рук • 💰 Быстрая окупаемость • ⚡ Технология 42°C</p>
+  </div>
+</section>
+
+<!-- ADVANTAGES -->
+<section>
+  <div class="container">
+    <h2>Сравнение</h2>
+    <table class="table">
+      <tr>
+        <th>Традиционные аппараты</th>
+        <th>DENIZTHERMOPRO</th>
+      </tr>
+      <tr>
+        <td>Цена: $30–50K</td>
+        <td>Цена: $650</td>
+      </tr>
+      <tr>
+        <td>Окупаемость: 2–3 года</td>
+        <td>Окупаемость: 30 дней</td>
+      </tr>
+      <tr>
+        <td>Занимает место</td>
+        <td>0 м²</td>
+      </tr>
+      <tr>
+        <td>Требует ремонта</td>
+        <td>Не ломается</td>
+      </tr>
+    </table>
+  </div>
+</section>
+
+<!-- ORDER -->
+<section id="order">
+  <div class="container">
+    <h2>Закажите DENIZTHERMOPRO прямо сейчас</h2>
+
+    <!-- Форма простая: отправка на почту -->
+    <form action="mailto:alai261094@icloud.com" method="post" enctype="text/plain">
+      <input type="text" name="Имя" placeholder="Ваше имя" required>
+      <input type="email" name="Email" placeholder="Email" required>
+      <input type="tel" name="Телефон" placeholder="Телефон">
+      <textarea name="Тип" placeholder="Вы специалист или владелец клиники?"></textarea>
+      <button type="submit" class="btn btn-yellow">Оставить заявку</button>
+    </form>
+
+    <p>Свяжемся в течение 24 часов. Консультация бесплатно.</p>
+  </div>
+</section>
+
+<!-- TECH -->
+<section id="tech">
+  <div class="container">
+    <h2>Технология</h2>
+    <p>Инфракрасное излучение 42°C • Механическое воздействие</p>
+    <p>Улучшение микроциркуляции • Работа с жировой тканью • Стимуляция коллагена</p>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<div class="footer">
+  <p><b>Жан Доолатбеков</b></p>
+  <p>Тел: +7 915 163-04-94</p>
+  <p>Email: alai261094@icloud.com</p>
+  <p>© 2024 DENIZTHERMOPRO. Все права защищены.</p>
+</div>
+
+</body>
+</html>
+
